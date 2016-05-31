@@ -8,4 +8,4 @@
 
 
 # 開発用のアプリを登録
-![images/select_login_sc.png](Select Login Menu)
+[[images/select_login_sc.png]]
