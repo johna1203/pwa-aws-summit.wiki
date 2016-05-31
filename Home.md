@@ -28,9 +28,9 @@ Amazon Paymentsを使えば、簡単に決済をする事ができます。
 
 ### ドキュメント、開発ツールについて
 
-[Amazon Payment Widget Code Generator | Beta](http://johna1203.github.io/pwa-widget-generator/index.html)
-[Document En](https://payments.amazon.com/documentation)
+* [Amazon Payment Widget Code Generator | Beta](http://johna1203.github.io/pwa-widget-generator/index.html)
+* [Document En](https://payments.amazon.com/documentation)
 
 ### 質問について
 
-実装の質問については、[New issues](https://github.com/johna1203/pwa-aws-summit/issues/new) もしは、eps-jp-dev-support@amazon.com までメールで問い合わせて下さい。
+実装の質問については、[New issues](https://github.com/johna1203/pwa-aws-summit/issues/new) もしくは、eps-jp-dev-support@amazon.com までメールで問い合わせて下さい。
