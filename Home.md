@@ -21,15 +21,16 @@ Amazon Paymentsを使えば、簡単に決済をする事ができます。
 * [Amazon Paymentsの導入事例](#user-content-amazon-paymentsの導入事例)
 
 ### Amazon Payments SDK
-[PHP](https://github.com/amzn/login-and-pay-with-amazon-sdk-php)
-
-[Ruby](https://github.com/amzn/login-and-pay-with-amazon-sdk-ruby)
-
-[Java](https://github.com/amzn/login-and-pay-with-amazon-sdk-java)
-
-[Python](https://github.com/amzn/login-and-pay-with-amazon-sdk-python)
+* [PHP SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-php)
+* [Ruby SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-ruby)
+* [Java SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-java)
+* [Python SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-python)
 
 ### ドキュメント、開発ツールについて
 
+[Amazon Payment Widget Code Generator | Beta](http://johna1203.github.io/pwa-widget-generator/index.html)
+[Document En](https://payments.amazon.com/documentation)
 
 ### 質問について
+
+実装の質問については、[New issues](https://github.com/johna1203/pwa-aws-summit/issues/new) もしは、eps-jp-dev-support@amazon.com までメールで問い合わせて下さい。
