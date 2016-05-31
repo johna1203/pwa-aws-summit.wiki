@@ -1,5 +1,5 @@
-* [Seller Centralにログイン](#login)
-* [開発用のアプリを確認](#開発用のアプリを登録)
+* [Seller Centralにログイン](#user-content-seller-centralにログイン)
+* [開発用のアプリを確認](#開発用のアプリを確認)
 
 
 
@@ -8,7 +8,6 @@ AWSサミットで渡した、クーポンに [Seller Central](https://sellercen
 その情報を使って [Seller Central](https://sellercentral.amazon.co.jp/) へログインしてください。
 
 [https://sellercentral.amazon.co.jp](https://sellercentral.amazon.co.jp)
-
 
 # 開発用のアプリを確認
 [[images/select_login_sc.png]]
