@@ -1,3 +1,5 @@
+[[images/amazon-payments-logo.jpg]]
+
 ## Resources
 
 * Seller Central で開発キーの確認
