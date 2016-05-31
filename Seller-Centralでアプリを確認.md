@@ -9,5 +9,5 @@ AWSサミットで渡した、クーポンに [Seller Central](https://sellercen
 
 [https://sellercentral.amazon.co.jp](https://sellercentral.amazon.co.jp)
 
-# 開発用のアプリを確認
+### 開発用のアプリを確認
 [[images/select_login_sc.png]]
