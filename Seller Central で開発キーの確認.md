@@ -1,18 +1,18 @@
 * [Seller Centralにログイン](#user-content-seller-centralにログイン)
-* [開発用のアプリを確認](#user-content-開発用のアプリを確認)
+* [App ID の確認](#user-content-app-id-の確認)
 
 
 
 ### Seller Centralにログイン
 
+[https://sellercentral.amazon.co.jp](https://sellercentral.amazon.co.jp)
 [[images/seller_central_login.png]]
 
-AWSサミットで渡した、クーポンに [Seller Central](https://sellercentral.amazon.co.jp/) のログイン情報が書かれていますので
-その情報を使って [Seller Central](https://sellercentral.amazon.co.jp/) へログインしてください。
+AWSサミットで渡した、クーポンに [Seller Central](https://sellercentral.amazon.co.jp/) のログイン情報が書かれていますのでその情報を使って [Seller Central](https://sellercentral.amazon.co.jp/) へログインしてください。
 
+### App ID の確認
+クーポンにはログイン情報と一緒に、Application: が記述されています。それが、あなたの開発用のアプリケーションです。
+各アプリケーションには、App IDがあるのでそれを Seller Central での確認方法を教えます。
 
-
-[https://sellercentral.amazon.co.jp](https://sellercentral.amazon.co.jp)
-
-### 開発用のアプリを確認
-[[images/select_login_sc.png]]
+Seller Centralの HeaderメニューのSelect boxから **Amazonログイン** を選択してください。
+[[images/seller_central_login.png]]
