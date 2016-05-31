@@ -14,5 +14,8 @@ AWSサミットで渡した、クーポンに [Seller Central](https://sellercen
 クーポンにはログイン情報と一緒に、Application: が記述されています。それが、あなたの開発用のアプリケーションです。
 各アプリケーションには、App IDがあるのでそれを Seller Central での確認方法を教えます。
 
-Seller Centralの HeaderメニューのSelect boxから **Amazonログイン** を選択してください。
+1. Seller Centralの HeaderメニューのSelect boxから **Amazonログイン** を選択してください。
 [[images/select_login_menu.png]]
+
+* アプリケーション一覧から、クーポンに記述されているアプリケーション名を探すしてキーを確認する。
+[[images/check_app_keys.png]]
