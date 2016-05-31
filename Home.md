@@ -6,6 +6,6 @@
 
 * Address Widgets と Wallet Widgetsの追加
 
-* 質問について
+### 質問について
 
 実装に関する質問は、[Issues](https://github.com/johna1203/pwa-aws-summit/issues) から [New issue](https://github.com/johna1203/pwa-aws-summit/issues/new) を作ってください。
