@@ -1,5 +1,4 @@
 [[images/amazon-payments-logo.jpg]]
-[[images/widgets.png]]
 [[images/btn-jp-pwa-gold.png]]
 ## Resources
 
