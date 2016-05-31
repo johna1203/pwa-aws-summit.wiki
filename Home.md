@@ -16,7 +16,7 @@ Amazon Paymentsを使えば、簡単に決済をする事ができます。
 
 * [Seller Central で開発キーの確認](https://github.com/johna1203/pwa-aws-summit/wiki/Seller-Central-%E3%81%A7%E9%96%8B%E7%99%BA%E3%82%AD%E3%83%BC%E3%81%AE%E7%A2%BA%E8%AA%8D)
 * [SDKのインストール](#user-content-amazon-payments-sdk)
-* [ドキュメント、開発ツールについて](#user-content-ドキュメント、開発ツールについて)
+* [ドキュメント、開発ツールについて](#user-content-ドキュメント開発ツールについて)
 * [質問について](#user-content-質問について)
 * [Amazon Paymentsの導入事例](#user-content-amazon-paymentsの導入事例)
 
