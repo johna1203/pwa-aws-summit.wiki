@@ -1,1 +1,1 @@
-実装に関する質問は、[New issue](https://github.com/johna1203/pwa-aws-summit/issues/new) からお願いいたします。
+実装に関する質問は [New issue](https://github.com/johna1203/pwa-aws-summit/issues/new) からお願いいたします。
