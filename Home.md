@@ -2,7 +2,12 @@
 [[images/btn-jp-pwa-gold.png]]
 
 Miniハッカソンへようこそ！ Amazon Payments と AWS を使って面白いアプリケーションを作ってみよう！
-Amazon Paymentsを使えば！
+
+Amazon Paymentsを使えば、簡単に決済をする事ができます。
+
+本来は、Amazon Paymentsの開発を始めるには契約や審査などが必要ですがAWS Summit特別企画でAmazon Paymentsのブースにて
+**クーポン** をもらった **開発者限定** にすぐに **Sandbox** を使ってプログラムが組む事ができます。
+
 
 ## Resources
 
