@@ -1,5 +1,5 @@
 [[images/amazon-payments-logo.jpg]]
-
+[[images/widgets.png]]
 ## Resources
 
 * [Seller Central で開発キーの確認](https://github.com/johna1203/pwa-aws-summit/wiki/Seller-Central-%E3%81%A7%E9%96%8B%E7%99%BA%E3%82%AD%E3%83%BC%E3%81%AE%E7%A2%BA%E8%AA%8D)
