@@ -4,7 +4,9 @@
 
 ### Widgets Buttonの追加
 
-### Address Widgets と Wallet Widgetsの追加
+### Address Widgets と Wallet
+
+### ドキュメント、開発ツールについて
 
 ### 質問について
 
