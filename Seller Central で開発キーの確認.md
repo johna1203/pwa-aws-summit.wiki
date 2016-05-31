@@ -17,5 +17,5 @@ AWSサミットで渡した、クーポンに [Seller Central](https://sellercen
 1. Seller Centralの HeaderメニューのSelect boxから **Amazonログイン** を選択してください。
 [[images/select_login_menu.png]]
 
-* アプリケーション一覧から、クーポンに記述されているアプリケーション名を探すしてキーを確認する。
+2. アプリケーション一覧から、クーポンに記述されているアプリケーション名を探すしてキーを確認する。
 [[images/check_app_keys.png]]
