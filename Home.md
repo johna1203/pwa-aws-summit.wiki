@@ -2,7 +2,7 @@
 
 ## Resources
 
-* Seller Central で開発キーの確認
+* [Seller Central で開発キーの確認](https://github.com/johna1203/pwa-aws-summit/wiki/Seller-Central-%E3%81%A7%E9%96%8B%E7%99%BA%E3%82%AD%E3%83%BC%E3%81%AE%E7%A2%BA%E8%AA%8D)
 * [SDKのインストール](https://github.com/johna1203/pwa-aws-summit/wiki/SDK%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 * Widgets Buttonの追加
 * Address Widgets と Wallet
