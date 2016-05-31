@@ -15,4 +15,4 @@ AWSサミットで渡した、クーポンに [Seller Central](https://sellercen
 各アプリケーションには、App IDがあるのでそれを Seller Central での確認方法を教えます。
 
 Seller Centralの HeaderメニューのSelect boxから **Amazonログイン** を選択してください。
-[[images/seller_central_login.png]]
+[[images/select_login_menu.png]]
