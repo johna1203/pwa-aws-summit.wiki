@@ -1,10 +1,10 @@
-* Seller Central で開発キーの確認
+### Seller Central で開発キーの確認
 
-* SDKのインストール
+### SDKのインストール
 
-* Widgets Buttonの追加
+### Widgets Buttonの追加
 
-* Address Widgets と Wallet Widgetsの追加
+### Address Widgets と Wallet Widgetsの追加
 
 ### 質問について
 
