@@ -24,7 +24,7 @@ Amazon Paymentsを使えば、簡単に決済をする事ができます。
 * [PHP SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-php)
 * [Ruby SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-ruby)
 * [Java SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-java)
-* [JAVA SDK ZIP File](https://s3-us-west-2.amazonaws.com/eps-dse-sdk/LoginandPaywithAmazonSDK-Java-1.0.19_JP.zip)
+* [JAVA SDK JAR](https://s3-us-west-2.amazonaws.com/eps-dse-sdk/LoginandPaywithAmazonSDK-Java-1.0.19_JP.zip)
 * [Python SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-python)
 
 ### ドキュメント、開発ツールについて
