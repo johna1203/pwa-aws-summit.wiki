@@ -18,16 +18,20 @@ Amazon Paymentsを使えば、簡単に決済をする事ができます。
 * [SDKのインストール](#user-content-amazon-payments-sdk)
 * [ドキュメント、開発ツールについて](#user-content-ドキュメント開発ツールについて)
 * [質問について](#user-content-質問について)
-* [Amazon Paymentsの導入事例](#user-content-amazon-paymentsの導入事例)
+* [Amazon Paymentsの導入サイト一覧](https://payments.amazon.co.jp/customers/featuredmerchants)
 
 ### Amazon Payments SDK
 * [PHP SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-php)
 * [Ruby SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-ruby)
 * [Java SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-java)
+* [JAVA SDK JAR](https://s3-us-west-2.amazonaws.com/eps-dse-sdk/LoginandPaywithAmazonSDK-Java-1.0.19_JP.zip)
 * [Python SDK](https://github.com/amzn/login-and-pay-with-amazon-sdk-python)
 
 ### ドキュメント、開発ツールについて
 
+* [インテグレーションガイド PDF](https://images-na.ssl-images-amazon.com/images/G/09/AmazonPayments/LoginAndPayWithAmazonIntegrationGuide_JP.pdf)
+* [APIリファレンス PDF](https://images-na.ssl-images-amazon.com/images/G/09/AmazonPayments/MWSOffAmazonPaymentsApiReference_JP.pdf)
+* [UXガイド PDF](https://images-na.ssl-images-amazon.com/images/G/09/AmazonPayments/LoginAndPayWithAmazonUx_JP.pdf)
 * [Amazon Payment Widget Code Generator | Beta](http://johna1203.github.io/pwa-widget-generator/index.html)
 * [Document En](https://payments.amazon.com/documentation)
 
