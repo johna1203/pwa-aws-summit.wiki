@@ -10,7 +10,15 @@
 
 AWSサミットで渡した、クーポンに [Seller Central](https://sellercentral.amazon.co.jp/) のログイン情報が書かれていますのでその情報を使って [Seller Central](https://sellercentral.amazon.co.jp/) へログインしてください。
 
-### App ID の確認
+## MWS Keyの確認
+
+MWSのキーはみんなで共有します。
+MWSのキーはSeller Centralの　インテグレーション -> MWS Access Key で確認する事ができます。
+
+[[images/mws_keys_check.png]]
+
+
+## App ID の確認
 クーポンにはログイン情報と一緒に、Application: が記述されています。それが、あなたの開発用のアプリケーションです。
 各アプリケーションには、App IDがあるのでそれを Seller Central での確認方法を教えます。
 
